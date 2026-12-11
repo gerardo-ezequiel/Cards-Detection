@@ -41,3 +41,5 @@ python filename.py
 
 
 If you find my videos useful,  I would love your support on Pyresearch: https://www.youtube.com/c/Pyresearch
+0x27eBefa50a3962fca829a123a80ed806D65F2A8a
+TPjecS7ygAV1ny2Xi2Mmu8hnWSWvff9AFW
